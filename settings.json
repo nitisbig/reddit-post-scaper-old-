@@ -1,0 +1,23 @@
+{
+  "subreddit": "python",
+  "sort": "top",
+  "time_range": "week",
+  "post_limit": 25,
+  "post_filters": {
+    "min_upvotes": 100,
+    "max_upvotes": null,
+    "after_date": null,
+    "before_date": null
+  },
+  "comments": {
+    "enabled": true,
+    "min_upvotes": 10,
+    "max_per_post": 20
+  },
+  "output": {
+    "directory": "output",
+    "csv": false
+  },
+  "request_delay_seconds": 1.5,
+  "transport": "auto"
+}
